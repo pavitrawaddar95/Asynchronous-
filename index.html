@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <div>
+        <h1>Weather Dashboard</h1>
+        <p>Search any city and get live weather metrics with async JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="weather-panel">
+      <form id="weather-form" class="search-form" autocomplete="off">
+        <label for="city-input">City name</label>
+        <div class="search-row">
+          <input id="city-input" name="city" type="text" placeholder="e.g. New York" required />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <div id="status-message" class="status-message"></div>
+
+      <section id="dashboard" class="dashboard hidden" aria-live="polite">
+        <div class="location-card">
+          <h2 id="location-name"></h2>
+          <p id="location-region" class="muted"></p>
+        </div>
+
+        <div class="metric-grid">
+          <article class="metric-card">
+            <h3>Temperature</h3>
+            <p id="temperature">--</p>
+          </article>
+          <article class="metric-card">
+            <h3>Humidity</h3>
+            <p id="humidity">--</p>
+          </article>
+          <article class="metric-card">
+            <h3>Wind Speed</h3>
+            <p id="wind-speed">--</p>
+          </article>
+          <article class="metric-card">
+            <h3>Local Time</h3>
+            <p id="local-time">--</p>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

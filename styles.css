@@ -1,0 +1,168 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --surface: #111827;
+  --surface-2: #1f2937;
+  --text: #f8fafc;
+  --muted: #93a5be;
+  --accent: #38bdf8;
+  --danger: #fb7185;
+  --radius: 24px;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(56, 189, 248, 0.18), transparent 25%),
+    linear-gradient(180deg, #020617 0%, #111827 100%);
+  color: var(--text);
+}
+
+.app-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.hero {
+  margin-bottom: 2rem;
+  padding: 2rem;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: var(--radius);
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  letter-spacing: -0.05em;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.weather-panel {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.search-form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.search-form label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.search-row {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 1fr auto;
+}
+
+.search-row input {
+  width: 100%;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 16px;
+  background: #0f172a;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.search-row button {
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  color: #0f172a;
+  font-weight: 700;
+  padding: 1rem 1.3rem;
+  cursor: pointer;
+}
+
+.search-row button:hover {
+  opacity: 0.95;
+}
+
+.status-message {
+  min-height: 1.8rem;
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.status-message.error {
+  color: var(--danger);
+}
+
+.dashboard {
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.location-card {
+  margin-bottom: 1.5rem;
+}
+
+.location-card h2 {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+}
+
+.location-card .muted {
+  margin: 0;
+  color: var(--muted);
+}
+
+.metric-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.metric-card {
+  padding: 1.25rem;
+  border-radius: 20px;
+  background: rgba(30, 41, 59, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.metric-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.metric-card p {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 1.5rem;
+  }
+  .search-row {
+    grid-template-columns: 1fr;
+  }
+}
